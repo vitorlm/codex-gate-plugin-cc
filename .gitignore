@@ -9,6 +9,4 @@ spike/**/node_modules/
 .claude-plugin-data/
 
 # Local tooling / session config — not part of the published plugin.
-_bmad/
-_bmad-output/
 .claude/
